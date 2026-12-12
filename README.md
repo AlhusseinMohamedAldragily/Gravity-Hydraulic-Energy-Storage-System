@@ -184,5 +184,7 @@ MATLAB/Simulink and PLC source files are not included in this repository because
 
 
 
-This project was developed for academic and educational purposes. Successful electrical energy generation and system efficiency were not experimentally validated.
+## Disclaimer
+
+This project was developed for academic and educational purposes. The complete system was physically implemented and operated; however, the hydraulic pressure generated was insufficient to drive the turbine and achieve electrical power generation due to an error in the pressure head calculation. Consequently, successful electrical energy generation was not achieved during testing.
 
